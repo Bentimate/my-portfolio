@@ -1,0 +1,35 @@
+.card {
+    height: 400px;
+    width: auto;
+    aspect-ratio: 3 / 2;
+    /* border-radius: 20px; */
+    background-color: var(--white);
+
+    position: relative;
+}
+
+.card > img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+    opacity: 0.3;
+}
+.project-name {
+    font: var(--body-font);
+    font-size: 3rem;
+    font-weight: 600;
+    text-align: center;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    margin: 0;
+}
+
+.summ-description {
+
+}
+

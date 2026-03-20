@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    height: 100vh;
+    width: 100%;
+    background-color: var(--white);
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.page {
+    min-height: calc(100vh - var(--footer-height));
+    /* min-height: 80vh; */
+    margin-top: 100px;
+    margin-bottom: 50px;
+}

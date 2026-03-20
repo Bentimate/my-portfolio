@@ -1,0 +1,39 @@
+.carousel {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    column-gap: 50px;
+    overflow-x: scroll;
+}
+
+.proj-card {
+
+}
+
+/* .carousel button {
+    position: absolute;
+    top: 0;
+    background: rgba(190, 190, 190, 0.3);
+    border: none;
+    height: 100%;
+    width: 10%;
+    font-size: 30px;
+    padding: 20px;
+} */
+
+.prev {
+    left: 0;
+    box-shadow: inset 10px 0px 20px 0px white;
+}
+
+.prev:hover {
+    background: rgba(190, 190, 190, 0.5);
+}
+
+.next {
+    right: 0;
+}
+
+.next:hover {
+    background: rgba(190, 190, 190, 0.5);
+}

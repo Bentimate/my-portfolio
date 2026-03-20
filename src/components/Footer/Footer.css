@@ -1,0 +1,48 @@
+.footer {
+    height: var(--footer-height);
+    width: 100%;
+    padding-left: 50px;
+    background-color: white;
+    /* box-shadow: 0px -2px 4px 0 rgba(0, 0, 0, 0.2), 0px -3px 10px 0 rgba(0, 0, 0, 0.2); */
+    /* border-top: 2px solid var(--black); */
+    box-shadow: inset 0px 10px 20px 0 rgba(0, 0, 0, 0.1),
+                0 4px 10px 0 rgba(0, 0, 0, 0.3), 
+                0 3px 10px 0 rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 100;
+    box-sizing: border-box;
+}
+
+.copyright {
+    display: flex;
+    height: 100%;
+}
+
+.copyright > * {
+    display: flex;
+    align-items: center;
+}
+
+.name {
+    font: var(--subhead-font);
+    font-size: 1.3rem;
+    color: var(--gray);
+    height: 100%;
+    margin: 0;
+    margin-left: 10px;
+
+    position: relative;
+    bottom: 2px;
+}
+
+.logo {
+    font-family: 'Material Symbols Outlined';
+    font-size: 1.2rem;   
+    color: var(--gray);
+    font-variation-settings:
+    'FILL' 1,
+    'wght' 600,
+    'GRAD' 200,
+    'opsz' 48;
+}
+

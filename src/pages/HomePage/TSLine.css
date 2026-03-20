@@ -1,0 +1,29 @@
+.ts-line {
+    margin-left: 40px;
+    display: flex;
+    column-gap: 30px;
+}
+
+.ts-line h3 {
+    font: var(--body-font);
+    color: var(--red);
+    display: flex;
+    align-items: center;
+    width: 120px;
+}
+
+.tech-stack {
+    font: var(--body-font);
+    color: var(--gray);
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    column-gap: 10px;
+}
+.tech-stack > li {
+    border-left: 2px solid var(--border-color);
+    padding: 0px 16px;
+}
+.tech-stack > li:first-child {
+    border: none;
+}

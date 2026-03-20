@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+    --header-font: 800 48px/145% "Roboto", sans-serif;
+    --subhead-font: 400 32px "Oswald", sans-serif;
+    --body-font: 500 24px "Montserrat", sans-serif;
+    --highlight-font: 300 24px "Sour Gummy", sans-serif;
+
+    --white: rgb(245, 245, 245);
+    --black: rgb(31, 30, 30);
+    --border-color: rgb(145, 145, 145);
+    --gray: rgb(95, 95, 95);
+    --red: rgb(207, 37, 37);
+
+    --header-height: 100px;
+    --footer-height: 50px;
+}
+
+

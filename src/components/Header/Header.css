@@ -1,0 +1,74 @@
+.header {
+    font: var(--subhead-font);
+    font-size: 2rem;
+    color: var(--black);
+    position: fixed;
+    z-index: 100;
+    height: var(--header-height);
+    width: 100%;
+    
+    padding-left: 50px;
+    padding-right: 40px;
+    
+    font-weight: bold;
+
+    background-color: white;
+    box-shadow: inset 0px 0px 15px 0 rgba(0, 0, 0, 0.2),
+                0 4px 10px 0 rgba(0, 0, 0, 0.3), 
+                0 3px 10px 0 rgba(0, 0, 0, 0.3);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    box-sizing: border-box;
+
+    border-bottom: 4px solid var(--black);
+}
+
+.title {
+    margin: 0;
+    letter-spacing: 3px;
+    cursor: pointer;
+}
+
+.nav-menu {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    /* justify-content: space-evenly; */
+}
+
+.nav-button {
+    display: flex;
+    align-items: center;
+
+    height: 100%;
+    width: 100%;
+    font-size: 1.5rem;
+    
+    transition-duration: 0.3s;
+
+    cursor: pointer;
+}
+
+.nav-text {
+    font-weight: 400;
+    height: 40%;
+    width: 100%;
+    padding: 0px 40px;
+    border-left: 1px solid var(--border-color);
+}
+.last {
+    border-right: 1px solid var(--border-color);
+}
+
+.nav-button:hover {
+    background-color: var(--gray);
+    color: var(--white);
+}
+
+.nav-button.clicked {
+    background-color: var(--gray);
+    color: var(--white);
+}
